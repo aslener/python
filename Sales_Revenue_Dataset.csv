@@ -1,0 +1,6 @@
+Order ID,Order Date,Customer Name,Product,Category,Region,Salesperson,Quantity,Unit Price,Discount (%),Revenue,Cost,Profit
+ORD1001,2026-01-05,John,Laptop,Electronics,South,Alice,2,45000,10,81000,63000,18000
+ORD1002,2026-01-08,Priya,Mouse,Accessories,North,Bob,5,800,5,3800,2600,1200
+ORD1003,2026-01-10,David,Keyboard,Accessories,West,Carol,3,1500,0,4500,3000,1500
+ORD1004,2026-01-12,Meena,Office Chair,Furniture,East,Dan,2,7000,8,12880,9000,3880
+ORD1005,2026-01-15,Rahul,Monitor,Electronics,South,Eva,1,15000,5,14250,10000,4250
